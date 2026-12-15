@@ -176,6 +176,26 @@ Maintained by [B2Trust](https://b2trust.com) — a multi-country business regist
 | **Bulk data** | 📦 Open data available (~353K companies)                                                       |
 | **Notes**     | Estonia's digital-first approach means excellent data quality. Registry code format: 8 digits. |
 
+#### 🇱🇻 Latvia — Uzņēmumu reģistrs (Register of Enterprises)
+
+|               |                                                                                                                                   |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| **Portal**    | https://www.ur.gov.lv/en/                                                                                                         |
+| **Auth**      | 🟢 Open data, no auth                                                                                                             |
+| **Format**    | CSV via the CKAN API of data.gov.lv                                                                                               |
+| **Bulk data** | 📦 [data.gov.lv/dati/lv/dataset/uz](https://data.gov.lv/dati/lv/dataset/uz) — register of enterprises, CC0                         |
+| **Notes**     | No free per-company REST API; use the bulk CSV (CKAN `package_show?id=uz` lists the files). Registration number format: 11 digits. |
+
+#### 🇱🇹 Lithuania — Registrų centras (Register of Legal Entities, JAR)
+
+|               |                                                                                                                                                                  |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Portal**    | https://www.registrucentras.lt/en/                                                                                                                               |
+| **Auth**      | 🟢 Open data, no auth                                                                                                                                            |
+| **Format**    | CSV (pipe-delimited) downloads; JSON via the national open data API [get.data.gov.lt](https://get.data.gov.lt/datasets/gov/rc/jar)                               |
+| **Bulk data** | 📦 [registrucentras.lt/aduomenys](https://www.registrucentras.lt/aduomenys/) — registered and deregistered entities, addresses, capital, financial statements     |
+| **Notes**     | Files are updated daily. Legal entity code (juridinio asmens kodas): 9 digits.                                                                                   |
+
 ### Central Europe
 
 #### 🇵🇱 Poland
@@ -426,6 +446,7 @@ These open datasets provide complete or near-complete company databases for bulk
 | BRIS                                                                                                              | Portal | Search business registers across all 27 EU member states. See *EU-Wide* above for the endpoint.          |
 | [LEI Search (GLEIF)](https://search.gleif.org/)                                                                   | API    | Global Legal Entity Identifier lookup. [API docs](https://www.gleif.org/en/lei-data/gleif-api). 🟢 Free. |
 | [OpenCorporates](https://opencorporates.com/)                                                                     | API    | 235M+ companies across 145 jurisdictions. Free for public benefit, 💰 paid commercial.                   |
+| [Baltic Firms](https://www.balticfirms.eu/en/developers)                                                         | API    | Lithuania, Latvia and Estonia from the official open registers in one REST API (OpenAPI spec) and MCP server. 🔑 Free key, 💰 paid tiers. |
 | B2Trust                                                                                                           | Web    | Free multi-country registry search. Queries government APIs in real-time. Maintainer of this list.       |
 | [Registry API Examples](https://github.com/B2Trust-Infrastructure/awesome-business-registries/tree/main/examples) | Code   | Minimal TypeScript snippets for querying 8 free, no-auth government registry APIs directly.              |
 
